@@ -1,4 +1,4 @@
-/** The Spanwire mark: three agents as poles joined by sagging wires, one amber message on a wire. Mirrors app/icon.svg. */
+/** The Spanwire mark: three agents as poles joined by sagging wires, one green message on a wire. Mirrors app/icon.svg. */
 export function Mark({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" aria-hidden className={className}>
@@ -20,7 +20,7 @@ export function Mark({ className }: { className?: string }) {
 /** Mark plus the "Spanwire" wordmark. */
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <span className={`inline-flex items-center gap-2 font-extrabold tracking-[-0.02em] ${className}`}>
+    <span className={`inline-flex items-center gap-2 font-semibold tracking-[-0.02em] ${className}`}>
       <Mark className="h-[1.3em] w-auto" />
       Spanwire
     </span>

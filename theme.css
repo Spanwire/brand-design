@@ -1,70 +1,77 @@
-/* Spanwire theme (.superdesign/design-system.md): paper and white surfaces, steel text and actions, and signal
-   amber for messages on the wire, focus and the active item. Status colours each carry one meaning:
-   success = live/delivered, warning = waiting/revoked/expired, destructive = rejected/delete, muted grey = idle. */
+/* Spanwire theme "Grid" (design-system.md): a management plane for agent fleets. Phosphor green on near-black
+   in dark, deep green on pale green-grey in light. Green is the signal (messages on the wire, focus, the active item,
+   primary actions) and also means live; it is never the only signal, every status carries its word.
+   success = live/delivered, warning = waiting/idle/revoked/expired, destructive = rejected/delete, faint = offline.
+   --grid is the hairline that frames regions; --rain is the RGB triple for the glyph rain behind the wire graph. */
 :root {
-  --background: #f2f4f3;
-  --foreground: #16242c;
+  color-scheme: light;
+  --background: #eef3ef;
+  --foreground: #0b1a10;
   --card: #ffffff;
-  --card-foreground: #16242c;
+  --card-foreground: #0b1a10;
   --popover: #ffffff;
-  --popover-foreground: #16242c;
-  --primary: #16242c;
+  --popover-foreground: #0b1a10;
+  --primary: #0a7a3a;
   --primary-foreground: #ffffff;
-  --primary-hover: #24363f;
-  --primary-soft: #e6ebed;
-  --secondary: #e9edec;
-  --secondary-foreground: #16242c;
-  --muted: #e9edec;
-  --muted-foreground: #56656d;
-  --faint: #8a979d;
-  /* shadcn's "accent" is the hover/focus fill of menu items, not our amber. */
-  --accent: #e9edec;
-  --accent-foreground: #16242c;
-  --signal: #eba417;
-  --destructive: #c4312a;
-  --destructive-soft: #fbe9e7;
-  --success: #1e8757;
-  --success-soft: #e1f2e9;
-  --warning: #946200;
-  --warning-soft: #fcf1d9;
-  --border: #d3dadb;
-  --input: #d3dadb;
-  --ring: #eba417;
-  --radius: 0.625rem;
+  --primary-hover: #08662f;
+  --primary-soft: #e2f2e8;
+  --secondary: #f6f9f6;
+  --secondary-foreground: #0b1a10;
+  --muted: #f6f9f6;
+  --muted-foreground: #4a6152;
+  --faint: #587061;
+  --accent: #f6f9f6;
+  --accent-foreground: #0b1a10;
+  --signal: #0a7a3a;
+  --signal-glow: rgb(10 122 58 / 0.25);
+  --destructive: #b8322a;
+  --destructive-soft: #fcebe9;
+  --success: #0a7a3a;
+  --success-soft: #e2f2e8;
+  --warning: #8a5a00;
+  --warning-soft: #fbf1dc;
+  --border: #d3ded6;
+  --grid: #e1e9e3;
+  --input: #6f8a77;
+  --ring: #0a7a3a;
+  --rain: 10 122 58;
+  --radius: 0.375rem;
 }
 
-/* Dark: follows the system setting. Steel surfaces, light text; primary actions flip to light so they stay the
-   strongest thing on the page. Tailwind's dark: variant uses the same media query. */
+/* Dark follows the system setting; Tailwind's dark: variant uses the same media query. */
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --background: #10181d;
-    --foreground: #e3e9eb;
-    --card: #172228;
-    --card-foreground: #e3e9eb;
-    --popover: #172228;
-    --popover-foreground: #e3e9eb;
-    --primary: #e3e9eb;
-    --primary-foreground: #10181d;
-    --primary-hover: #cfd8db;
-    --primary-soft: #24333b;
-    --secondary: #1d2a31;
-    --secondary-foreground: #e3e9eb;
-    --muted: #1d2a31;
-    --muted-foreground: #9aa8ae;
-    --faint: #6f7e85;
-    --accent: #1d2a31;
-    --accent-foreground: #e3e9eb;
-    --signal: #f0b12e;
-    --destructive: #e5605a;
-    --destructive-soft: #3a1d1b;
-    --success: #44c08a;
-    --success-soft: #173226;
-    --warning: #f0b12e;
-    --warning-soft: #3a2f17;
-    --border: #28363d;
-    --input: #28363d;
-    --ring: #f0b12e;
+    --background: #050806;
+    --foreground: #d9f5e1;
+    --card: #0a0f0b;
+    --card-foreground: #d9f5e1;
+    --popover: #0f1611;
+    --popover-foreground: #d9f5e1;
+    --primary: #3dff8c;
+    --primary-foreground: #03140a;
+    --primary-hover: #6bffa8;
+    --primary-soft: #0e2a19;
+    --secondary: #0f1611;
+    --secondary-foreground: #d9f5e1;
+    --muted: #0f1611;
+    --muted-foreground: #86a891;
+    --faint: #6f8f79;
+    --accent: #0f1611;
+    --accent-foreground: #d9f5e1;
+    --signal: #3dff8c;
+    --signal-glow: rgb(61 255 140 / 0.35);
+    --destructive: #ff6b5f;
+    --destructive-soft: #2e1210;
+    --success: #3dff8c;
+    --success-soft: #0e2a19;
+    --warning: #f5c044;
+    --warning-soft: #2b220c;
+    --border: #1b2a1f;
+    --grid: #122016;
+    --input: #4f7459;
+    --ring: #3dff8c;
+    --rain: 61 255 140;
   }
 }
 
@@ -87,6 +94,8 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-signal: var(--signal);
+  --color-signal-glow: var(--signal-glow);
+  --color-grid: var(--grid);
   --color-destructive: var(--destructive);
   --color-destructive-soft: var(--destructive-soft);
   --color-success: var(--success);
@@ -100,5 +109,5 @@
   --font-sans: var(--font-sans-loaded), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-sans);
   --font-mono: var(--font-mono-loaded), ui-monospace, "SFMono-Regular", monospace;
-  --shadow-popover: 0 8px 24px rgb(22 36 44 / 0.14);
+  --shadow-popover: 0 12px 32px rgb(0 0 0 / 0.35);
 }
