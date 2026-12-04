@@ -34,10 +34,11 @@ Neutrals are tinted green. Green is the one signal colour; amber and red are onl
 | `--primary`, `--signal` | #3DFF8C           | #0A7A3A           | primary buttons, messages on the wire, focus, active item |
 | `--primary-foreground`  | #03140A           | #FFFFFF           | text on primary                                           |
 | `--success` / soft      | #3DFF8C / #0E2A19 | #0A7A3A / #E2F2E8 | live, delivered, connected                                |
-| `--warning` / soft      | #F5C044 / #2B220C | #8A5A00 / #FBF1DC | waiting, idle, expiring, revoked                          |
+| `--warning` / soft      | #FFB000 / #2B220C | #8A5A00 / #FBF1DC | waiting, idle, expiring, revoked                          |
 | `--destructive` / soft  | #FF6B5F / #2E1210 | #B8322A / #FCEBE9 | rejected, errors, delete                                  |
 
 - Green means both "signal" and "live", so a status is never colour alone: every status badge, node and dot carries its word (`live`, `waiting`, `rejected`, `idle`), and rejected agents get a dashed ring.
+- In the wire graph a node's ring shows the agent's status (green is live); messages waiting for it are a small amber badge on the ring with their count, named in the legend and in the node's label, so amber marks where something waits instead of colouring the whole node.
 - `--signal-glow` is the soft glow on a wire that just carried a message and on live dots. No other glows, no gradients.
 
 ### Typography
