@@ -23,11 +23,11 @@
   --faint: #6b6b67;
   --accent: #f0f0ee;
   --accent-foreground: #1d1d1b;
-  --signal: #13843f;
-  --signal-glow: rgb(19 132 63 / 0.25);
+  --signal: #0f7a3a;
+  --signal-glow: rgb(15 122 58 / 0.25);
   --destructive: #c4302b;
   --destructive-soft: #fcebea;
-  --success: #13843f;
+  --success: #0f7a3a;
   --success-soft: #e3f3e8;
   --warning: #8a6100;
   --warning-soft: #fbf1d6;
@@ -35,7 +35,7 @@
   --grid: #ececea;
   --input: #8a8a86;
   --ring: #1f6feb;
-  --rain: 19 132 63;
+  --rain: 15 122 58;
   --radius: 0.75rem;
 }
 
