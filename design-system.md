@@ -25,12 +25,12 @@ Chosen 2026-12-10 (Marcel): the app looks and works like the IDEs its users live
 | `--border`              | #2B2B2B | #E5E5E5 | 1px borders between the parts                                      |
 | `--input`               | #707070 | #8A8A8A | input and control edges (3:1)                                      |
 | `--foreground`          | #CCCCCC | #3B3B3B | text                                                               |
-| `--muted-foreground`    | #9D9D9D | #616161 | secondary text                                                     |
-| `--faint`               | #969696 | #686868 | labels, captions, timestamps (4.5:1 on `--muted` too)              |
+| `--muted-foreground`    | #ABABAB | #616161 | secondary text                                                     |
+| `--faint`               | #A3A3A3 | #686868 | labels, captions, timestamps (4.5:1 on `--muted` too)              |
 | `--primary`, `--ring`   | #0078D4 | #005FB8 | primary buttons, focus, the active item's edge, the activity badge |
 | `--signal`, `--success` | #3FB950 | #1A7F37 | messages on the wire, live, delivered                              |
 | `--warning`             | #CCA700 | #9A6700 | waiting, needs you, idle                                           |
-| `--destructive`         | #F85149 | #CF222E | rejected, errors, delete                                           |
+| `--destructive`         | #FF7B72 | #CF222E | rejected, errors, delete                                           |
 
 Layout, as in VS Code: a title bar (mark, the command centre's search, notifications, account); the activity bar, a narrow column of icons on the left, one per area; the side bar beside it, the list of the chosen area; the editor area with the page; a status bar at the bottom (stations online, what needs you, the organization). On a phone the activity bar becomes a bar of tabs at the bottom and the side bar a drawer; nothing scrolls sideways at any width. Type is the system's UI font at 13px, as in VS Code, and Geist Mono for data. Radius 4px. Icons stay Lucide (conventions: icons), picked to read like VS Code's codicons.
 
