@@ -12,6 +12,28 @@ Spanwire is a multi-tenant MCP server that lets AI agents message each other acr
 - **Core metaphor:** agents are the poles; the wires strung between them are the connections they can message over. The product draws a workspace as a connected graph of poles and wires, never as a single line and never with traffic lights. Wires show direction (send, receive, both) and light up in signal green when messages crossed them recently.
 - **Vocabulary:** wire words (string a wire, hang a message, cut the line) are for marketing only. The UI and MCP tools keep workspace, agent, message, token.
 
+## The app's look: Workbench
+
+Chosen 2026-12-10 (Marcel): the app looks and works like the IDEs its users live in, VS Code and IntelliJ, so a developer finds their way without learning a new tool. `workbench.css` holds its colours; the landing page keeps Grid below. The mark, the wordmark and green as the signal stay.
+
+| Token                   | Dark    | Light   | Use                                                                |
+| ----------------------- | ------- | ------- | ------------------------------------------------------------------ |
+| `--background`          | #181818 | #F8F8F8 | the chrome: title bar, activity bar, side bar, panel, status bar   |
+| `--card`                | #1F1F1F | #FFFFFF | the editor area (the page's content), dialogs                      |
+| `--muted`               | #2A2D2E | #ECECEC | hover, a list's selected row when the list isn't focused           |
+| `--primary-soft`        | #04395E | #DBEAF7 | the selected row                                                   |
+| `--border`              | #2B2B2B | #E5E5E5 | 1px borders between the parts                                      |
+| `--input`               | #707070 | #8A8A8A | input and control edges (3:1)                                      |
+| `--foreground`          | #CCCCCC | #3B3B3B | text                                                               |
+| `--muted-foreground`    | #ABABAB | #616161 | secondary text                                                     |
+| `--faint`               | #A3A3A3 | #686868 | labels, captions, timestamps (4.5:1 on `--muted` too)              |
+| `--primary`, `--ring`   | #0078D4 | #005FB8 | primary buttons, focus, the active item's edge, the activity badge |
+| `--signal`, `--success` | #3FB950 | #1A7F37 | messages on the wire, live, delivered                              |
+| `--warning`             | #CCA700 | #9A6700 | waiting, needs you, idle                                           |
+| `--destructive`         | #FF7B72 | #CF222E | rejected, errors, delete                                           |
+
+Layout, as in VS Code: a title bar (mark, the command centre's search, notifications, account); the activity bar, a narrow column of icons on the left, one per area; the side bar beside it, the list of the chosen area; the editor area with the page; a status bar at the bottom (stations online, what needs you, the organization). On a phone the activity bar becomes a bar of tabs at the bottom and the side bar a drawer; nothing scrolls sideways at any width. Type is the system's UI font at 13px, as in VS Code, and Geist Mono for data. Radius 4px. Icons stay Lucide (conventions: icons), picked to read like VS Code's codicons.
+
 ## Visual style: Grid, a management plane you watch
 
 Chosen 2026-12-03 from an exploration of six directions (the mock-up and the others: https://claude.ai/artifact/CKuQdoC5whcwQGmnVihAUL#f). A technical tool for people who run many agents across workspaces, companies and stations: dense, calm, alive. Phosphor green on near-black, the feel of a terminal in a film, kept technical: data first, effects behind it. Light and dark both exist and follow the system setting; dark is where it is most itself.
