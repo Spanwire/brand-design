@@ -3,7 +3,7 @@
 Shared by the app (`Spanwire/spanwire`, at `frontend/brand/`) and the landing page (`Spanwire/landing`, at `brand/`) as a git submodule.
 
 - `theme.css`: colour tokens (light, and dark via `prefers-color-scheme`), radius, and the Tailwind v4 `@theme` mapping. Import it after `@import "tailwindcss";`.
-- `workbench.css`: the app's look, Workbench (close to VS Code's Dark Modern and Light Modern). The app imports it after `theme.css`; the landing page doesn't.
+- `conversation.css`: the app's look, Conversation (close to the Claude and ChatGPT apps). The app imports it after `theme.css`; the landing page doesn't.
 - `Logo.tsx`: `Mark` and `Logo`. Needs `--signal` from `theme.css`.
 - `assets/`: the mark (dark ink for light surfaces, light for dark surfaces) and the app icon. Next.js wants icons inside `app/`, so consumers keep copies; re-copy when the mark changes.
 - `design-system.md`: the design system.
