@@ -22,6 +22,7 @@ Chosen 2026-12-10 (Marcel), replacing Workbench (VS Code's look, chosen the same
 | `--sidebar`             | #181818 | #F7F7F5 | the side bar, a shade off the page                                   |
 | `--card`, `--popover`   | #2A2A2A | #FFFFFF | cards, the composer, menus and dialogs                               |
 | `--muted`               | #2F2F2F | #F0F0EE | hover                                                                |
+| `--bubble`              | #263852 | #DCEBFC | the person's own turns in a conversation, light blue as in Claude    |
 | `--primary-soft`        | #363636 | #E8E8E6 | the selected row                                                     |
 | `--border`              | #353535 | #E3E3E0 | 1px borders                                                          |
 | `--input`               | #767676 | #8A8A86 | input and control edges (3:1)                                        |

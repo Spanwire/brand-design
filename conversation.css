@@ -12,6 +12,8 @@
   --popover-foreground: #1d1d1b;
   --sidebar: #f7f7f5;
   --sidebar-foreground: #1d1d1b;
+  --bubble: #dcebfc;
+  --bubble-foreground: #1d1d1b;
   --primary: #1d1d1b;
   --primary-foreground: #ffffff;
   --primary-hover: #000000;
@@ -50,6 +52,8 @@
     --popover-foreground: #ececec;
     --sidebar: #181818;
     --sidebar-foreground: #ececec;
+    --bubble: #263852;
+    --bubble-foreground: #ececec;
     --primary: #ececec;
     --primary-foreground: #171717;
     --primary-hover: #ffffff;
@@ -87,6 +91,8 @@
   --popover-foreground: #ececec;
   --sidebar: #181818;
   --sidebar-foreground: #ececec;
+  --bubble: #263852;
+  --bubble-foreground: #ececec;
   --primary: #ececec;
   --primary-foreground: #171717;
   --primary-hover: #ffffff;
